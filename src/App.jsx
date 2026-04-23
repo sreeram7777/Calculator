@@ -4,7 +4,9 @@ import Calculator from "./Calculator";
 function App() {
   return (
     <div className="container">
-      <Calculator />
+      <div className="box">
+        <Calculator />
+      </div>
     </div>
   );
 }

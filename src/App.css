@@ -1,0 +1,14 @@
+.container {
+  display: flex; /* change this */
+  justify-content: center;
+  align-items: center; /* vertical center */
+  height: 100vh; /* full screen */
+  border: 20px solid rgb(240, 12, 12);
+}
+.box {
+  width: fit-content;
+  margin: auto;
+  border: 2px solid black;
+  padding: 20px;
+  border-radius: 10px;
+}
